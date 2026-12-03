@@ -1,4 +1,14 @@
-# Applied Computing Foundations
+# ARCHIVED: Older Documentation Repo
+
+> **Status:** Retired December 2026.
+> No longer maintained.
+>
+> For current documentation, see the
+> [Guide to Professional Python](https://denisecase.github.io/pro-analytics-02/foundations/).
+
+---
+
+## Applied Computing Foundations
 
 <!-- README opening order
 

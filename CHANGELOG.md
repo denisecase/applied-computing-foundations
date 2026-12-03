@@ -11,6 +11,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+- Moved into <https://github.com/denisecase/pro-analytics-02>
+- Archived 2026-12-03
+
 ---
 
 ## [0.9.2] - 2026-08-22
